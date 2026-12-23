@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hu&#7923;nh Ng&#7885;c Quang&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 29, Total Commits  : 1861, Total PRs: 262, Total Issues: 182, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 29, Total Commits  : 1874, Total PRs: 266, Total Issues: 187, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 76.24132806326516;
+        stroke-dashoffset: 74.49717542073421;
       }
     }
   
@@ -185,7 +185,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >262</text>
+      >266</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -200,7 +200,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >182</text>
+      >187</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
